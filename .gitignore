@@ -1,0 +1,56 @@
+# .gitignore in the ROOT directory
+
+### General / IDE ###
+.DS_Store
+*.pem
+.vscode/
+.idea/
+
+### Frontend (Next.js) ###
+# All paths are relative to the root, so we add 'frontend/'
+
+# dependencies
+frontend/node_modules
+frontend/.pnp
+frontend/.pnp.*
+
+# next.js
+frontend/.next/
+frontend/out/
+
+# production
+frontend/build
+
+# debug
+frontend/npm-debug.log*
+frontend/yarn-debug.log*
+frontend/yarn-error.log*
+frontend/.pnpm-debug.log*
+
+# vercel
+frontend/.vercel
+
+# typescript
+frontend/*.tsbuildinfo
+frontend/next-env.d.ts
+
+### Backend (Example for Node.js) ###
+# Add your backend-specific rules here
+
+# dependencies
+backend/node_modules
+
+# production
+backend/dist
+backend/build
+
+# debug
+backend/npm-debug.log*
+backend/yarn-debug.log*
+backend/yarn-error.log*
+
+### Environment Variables ###
+# Ignore all .env files in any subdirectory
+# This is a critical security practice!
+**/.env*
+!**/.env.example
